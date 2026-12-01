@@ -1,10 +1,82 @@
 [
   {
     "source": "The Hacker News",
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "published": "2026-11-28T08:08:11+00:00",
-    "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email.",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "published": "2026-12-01T05:10:24+00:00",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "published": "2026-12-01T02:29:47+00:00",
+    "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "published": "2026-11-30T17:53:41+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "published": "2026-11-30T16:38:52+00:00",
+    "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "published": "2026-11-30T16:02:56+00:00",
+    "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.\n\nAnyone who keeps an AWS key in.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "published": "2026-11-30T15:16:38+00:00",
+    "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "published": "2026-11-30T12:23:02+00:00",
+    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\n\nThe maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.\n\nThe flaw is tracked as GHSA-cfvg-5q96-8mhm, with a.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "published": "2026-11-30T12:04:14+00:00",
+    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.\n\n\"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "published": "2026-11-30T10:43:14+00:00",
+    "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "published": "2026-11-30T08:51:11+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (\u6559\u7236\u79d1\u6280) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote.",
     "extra": {}
   }
 ]
