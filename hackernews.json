@@ -1,106 +1,58 @@
 [
   {
     "source": "The Hacker News",
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "published": "2026-12-05T18:12:30+00:00",
-    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today.",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "published": "2026-12-07T17:50:04+00:00",
+    "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\n\nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "published": "2026-12-05T17:28:53+00:00",
-    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October.",
+    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "published": "2026-12-07T16:12:42+00:00",
+    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "published": "2026-12-05T11:17:01+00:00",
-    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a.",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "published": "2026-12-07T13:44:30+00:00",
+    "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "published": "2026-12-05T11:16:48+00:00",
-    "summary": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility.",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "published": "2026-12-07T12:56:26+00:00",
+    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-    "published": "2026-12-05T11:04:59+00:00",
-    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which.",
+    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "published": "2026-12-07T11:39:40+00:00",
+    "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "published": "2026-12-05T05:55:22+00:00",
-    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics.",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "published": "2026-12-07T08:28:10+00:00",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-    "published": "2026-12-05T05:51:09+00:00",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3).",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-    "published": "2026-12-04T16:16:11+00:00",
-    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-    "published": "2026-12-04T12:02:04+00:00",
-    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation\u202fShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-    "published": "2026-12-04T11:36:14+00:00",
-    "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "published": "2026-12-04T11:01:47+00:00",
-    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-    "published": "2026-12-04T07:26:58+00:00",
-    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.\n\nZimbra released version 10.1.22 the same day, but the.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-    "published": "2026-12-04T07:08:57+00:00",
-    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.\n\nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms.",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "published": "2026-12-07T06:16:21+00:00",
+    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.\n\nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects.",
     "extra": {}
   }
 ]
