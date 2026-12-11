@@ -33,6 +33,7 @@
     "archive/cisa/cisa_2026_02.ndjson"
   ],
   "mandiant": [
+    "archive/mandiant/mandiant_2026_12.ndjson",
     "archive/mandiant/mandiant_2026_11.ndjson",
     "archive/mandiant/mandiant_2026_10.ndjson",
     "archive/mandiant/mandiant_2026_09.ndjson",
