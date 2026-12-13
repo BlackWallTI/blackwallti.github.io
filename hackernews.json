@@ -1,74 +1,34 @@
 [
   {
     "source": "The Hacker News",
-    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "published": "2026-12-11T16:41:37+00:00",
-    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve.",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "published": "2026-12-12T11:48:35+00:00",
+    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "published": "2026-12-11T13:37:18+00:00",
-    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents.",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "published": "2026-12-12T10:53:27+00:00",
+    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "published": "2026-12-11T12:40:00+00:00",
-    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer.",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "published": "2026-12-12T10:10:06+00:00",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "published": "2026-12-11T12:00:03+00:00",
-    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "published": "2026-12-11T09:19:37+00:00",
-    "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "published": "2026-12-11T08:13:21+00:00",
-    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-    "published": "2026-12-11T07:19:57+00:00",
-    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "published": "2026-12-11T07:06:30+00:00",
-    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential.",
-    "extra": {}
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-    "published": "2026-12-11T06:35:13+00:00",
-    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also.",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "published": "2026-12-12T09:44:28+00:00",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat.",
     "extra": {}
   }
 ]
