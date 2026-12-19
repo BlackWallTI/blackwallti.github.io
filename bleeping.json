@@ -1,90 +1,74 @@
 [
   {
     "source": "Bleeping Computer",
-    "title": "Booking.com warns of third-party breach exposing ID verification data",
-    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "published": "2026-12-17T20:19:23+00:00",
-    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "published": "2026-12-18T22:41:27+00:00",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "Redis suffers security breach exposing customer database backups",
-    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-    "published": "2026-12-17T19:24:00+00:00",
-    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "published": "2026-12-18T21:11:31+00:00",
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "published": "2026-12-17T17:32:37+00:00",
-    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "published": "2026-12-18T20:12:09+00:00",
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted\u00a0operations and may have compromised data. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "published": "2026-12-17T16:38:25+00:00",
-    "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "published": "2026-12-18T19:54:51+00:00",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "published": "2026-12-17T15:29:51+00:00",
-    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "published": "2026-12-18T15:00:10+00:00",
+    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "published": "2026-12-17T15:01:11+00:00",
-    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "published": "2026-12-18T11:24:48+00:00",
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-    "published": "2026-12-17T14:27:54+00:00",
-    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "published": "2026-12-18T10:20:40+00:00",
+    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "TikTok fined $2 bilion in Europe over addictive design",
-    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-    "published": "2026-12-17T13:24:48+00:00",
-    "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "2026-12-18T09:16:32+00:00",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
     "extra": {}
   },
   {
     "source": "Bleeping Computer",
-    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-    "published": "2026-12-17T12:21:42+00:00",
-    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-    "extra": {}
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-    "published": "2026-12-17T11:19:46+00:00",
-    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-    "extra": {}
-  },
-  {
-    "source": "Bleeping Computer",
-    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-    "published": "2026-12-17T10:00:00+00:00",
-    "summary": "A new Android malware called GhostBroker,\u00a0distributed through a fraudulent investment platform,\u00a0is packing more than 100 exploits to root devices. [...]",
+    "title": "1Password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "published": "2026-12-18T08:13:51+00:00",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
     "extra": {}
   }
 ]
