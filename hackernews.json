@@ -1,26 +1,106 @@
 [
   {
     "source": "The Hacker News",
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "published": "2026-12-19T07:23:54+00:00",
-    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the.",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "published": "2026-12-22T02:39:40+00:00",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\n\nThe iPhone maker said the issue was addressed by restricting.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "published": "2026-12-19T06:57:04+00:00",
-    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as.",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "published": "2026-12-22T02:28:11+00:00",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access.",
     "extra": {}
   },
   {
     "source": "The Hacker News",
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-    "published": "2026-12-19T06:49:06+00:00",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux.",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "published": "2026-12-22T02:26:28+00:00",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\n\"We are treating this matter as a high priority and are working.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "published": "2026-12-21T18:53:31+00:00",
+    "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "published": "2026-12-21T18:33:29+00:00",
+    "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.\n\nThey named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "published": "2026-12-21T18:09:44+00:00",
+    "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "published": "2026-12-21T17:56:57+00:00",
+    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "published": "2026-12-21T15:10:41+00:00",
+    "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "published": "2026-12-21T12:29:54+00:00",
+    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "published": "2026-12-21T12:21:36+00:00",
+    "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "published": "2026-12-21T11:30:25+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "published": "2026-12-21T11:30:00+00:00",
+    "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news.",
+    "extra": {}
+  },
+  {
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "published": "2026-12-21T07:27:23+00:00",
+    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA.",
     "extra": {}
   }
 ]
